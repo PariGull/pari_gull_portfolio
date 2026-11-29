@@ -1,0 +1,24 @@
+.lab{--lb:#0e1226;--lc:#141a33;--lp:#8b5cf6;--lcy:#22d3ee;--lt:#e8ebf7;--lm:#98a0c0;padding:96px 0;color:var(--lt)}
+.lab-wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+.lab-eyebrow{color:var(--lcy);letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;margin:0 0 8px}
+.lab h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 12px}.lab h2 em{color:var(--lp);font-style:italic}
+.lab-intro{color:var(--lm);max-width:62ch;margin:0 0 24px}
+.lab-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.lab-tabs button,.lab-card,.lab-x{font:inherit;cursor:pointer}
+.lab-tabs button{background:transparent;color:var(--lm);border:1px solid #2a3158;border-radius:99px;padding:6px 14px}
+.lab-tabs button[aria-pressed=true]{background:var(--lp);color:#fff;border-color:var(--lp)}
+.lab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.lab-card{text-align:left;background:var(--lc);color:var(--lt);border:1px solid #2a3158;border-radius:14px;padding:18px;transition:.2s}
+.lab-card:hover,.lab-card[aria-expanded=true]{border-color:var(--lcy);transform:translateY(-2px)}
+.lab-card small{color:var(--lcy);display:block;margin-bottom:6px}.lab-card b{display:block;margin-bottom:6px}.lab-card span{color:var(--lm);font-size:.9rem}
+.lab-panel{margin-top:24px;background:var(--lb);border:1px solid var(--lp);border-radius:16px;padding:24px}
+.lab-panel h3{margin:0 0 4px}.lab-panel .fm{color:var(--lm);font:.85rem ui-monospace,monospace;margin:0 0 16px}
+.lab-body{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.lab-body label{display:block;font-size:.85rem;color:var(--lm);margin-bottom:10px}
+.lab-body input,.lab-body textarea{width:100%;box-sizing:border-box;margin-top:4px;background:#0a0d1c;color:var(--lt);border:1px solid #2a3158;border-radius:8px;padding:8px 10px;font:inherit}
+.lab-body input:focus,.lab-body textarea:focus{outline:2px solid var(--lcy)}
+.lab-out div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid #232a4d}
+.lab-out strong{color:var(--lcy)}
+.lab-x{float:right;background:none;border:1px solid #2a3158;color:var(--lm);border-radius:8px;padding:4px 10px}
+.lab-note{color:var(--lm);font-size:.8rem;margin-top:20px}
+@media(max-width:700px){.lab-body{grid-template-columns:1fr}}
